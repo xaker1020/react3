@@ -1,0 +1,226 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1220px;
+    margin: 0 auto;
+}
+/* .rasm{
+  width: 100px;
+height: 50px;
+
+
+}
+header{ 
+  padding-top: 11px;
+  
+height: 29.031991958618164;
+
+display: flex;
+gap: 108px;
+align-items:center ;
+justify-content: space-around;
+
+
+}
+.header-left{
+  display: flex;
+ 
+}
+ul{
+  display: flex;
+  gap: 20px;
+  list-style: none;
+ 
+
+}
+ul li a{
+  text-decoration: none;
+   color: black;
+}
+button{
+  width: 64.38025665283203px;
+height: 18.348262786865234px;
+gap: 2.67px;
+border-radius: 1.34px;
+
+} */
+
+
+ * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+    body {
+      background: #fff;
+      color: #333;
+    }
+
+    /* Navbar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background: #fff;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    .navbar .logo {
+      font-weight: 700;
+      font-size: 24px;
+      color: #28a745;
+    }
+    .navbar ul {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+    }
+    .navbar ul li {
+      cursor: pointer;
+      font-weight: 600;
+      color: #333;
+    }
+    .navbar button {
+      background-color: #28a745;
+      border: none;
+      padding: 10px 18px;
+      color: white;
+      font-weight: 600;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    /* Hero Section */
+    .hero-section {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 80px 50px;
+      background: #f5f8fa;
+    }
+    .hero-text h1 {
+      font-size: 48px;
+      font-weight: 700;
+      color: #333;
+      line-height: 1.2;
+    }
+    .hero-text h1 span {
+      color: #28a745;
+    }
+    .hero-text p {
+      margin: 20px 0;
+      font-size: 18px;
+      color: #666;
+    }
+    .hero-text button {
+      background-color: #28a745;
+      color: white;
+      border: none;
+      padding: 14px 30px;
+      font-weight: 600;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .hero-img img {
+      max-width: 400px;
+      height: auto;
+    }
+
+    /* Clients Section */
+    .clients-section {
+      text-align: center;
+      padding: 60px 50px;
+    }
+    .clients-section h2 {
+      font-weight: 700;
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+    .clients-section p {
+      color: #666;
+      margin-bottom: 30px;
+      font-size: 16px;
+    }
+    .clients-logos {
+      display: flex;
+      justify-content: center;
+      gap: 50px;
+      flex-wrap: wrap;
+    }
+    .clients-logos img {
+      height: 40px;
+      opacity: 0.7;
+      transition: opacity 0.3s ease;
+    }
+    .clients-logos img:hover {
+      opacity: 1;
+    }
+
+    /* Features Section */
+    .features-section {
+      display: flex;
+      justify-content: space-around;
+      padding: 60px 50px;
+      background-color: #fafafa;
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+    .feature-box {
+      width: 30%;
+      background: white;
+      padding: 20px 30px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .feature-box h3 {
+      color: #28a745;
+      margin-bottom: 15px;
+    }
+    .feature-box p {
+      color: #555;
+      font-size: 15px;
+    }
+
+    /* Footer */
+    .footer-section {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 20px 50px;
+      margin-top: 50px;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero-section {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+      }
+      .hero-img img {
+        max-width: 300px;
+      }
+      .features-section {
+        flex-direction: column;
+        align-items: center;
+      }
+      .feature-box {
+        width: 80%;
+      }
+      .navbar {
+        flex-wrap: wrap;
+        gap: 15px;
+      }
+    }
+
+
+
+
+
+
